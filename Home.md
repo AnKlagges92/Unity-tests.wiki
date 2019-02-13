@@ -1,4 +1,7 @@
-Welcome to the Unity-tests wiki!
+# Welcome to the Unity-tests wiki!
+
+* The proyect will be separated in several scenes. 
+* The scripts will be contained in a folder named as the scene
 
 ## UI Architecture
 * This is a way of scripting the content of UI panels.
