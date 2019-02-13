@@ -1,0 +1,29 @@
+Welcome to the Unity-tests wiki!
+
+## UI Architecture
+* This is a way of scripting the content of UI panels.
+* This is independant on how the UI panels are called.
+
+### Pros & Cons
++ Allows code reuse at different abstraction levels (UIPart & UIContainer)
++ It's simple to add/remove new components/features
++ Allows showing in the inspector exactly the required references (without optional/unused references)
+
+- <span style="color:blue">A little bit of extra code needs to be written</span>
+
+RED APPLE (&#x1F34E;): 
+
+### How it works?
+UIPart: Encargada de manejar componentes
+Tendrán las referencias a los componentes
+Permitirán manejar (idealmente) una única acción
+Ejemplo: LevelTextUIPart, encargado de escribir el nivel en un texto 
+UIController: Encargada de manejar un único concepto  
+Se les inyectara los UIPart
+Tendrá la data relacionada
+Ejemplo: LevelUIController, encargado de mostrar el nivel
+UIContainer(TBD): Encargada de manejar una ventana o sección
+Heredará de Monobehaviour
+Tendrá las referencias a otros UIContainer y a las UIPart necesarias para los UIController
+Permitirá correr corutinas que morirán con el popup.
+Ejemplo: ProfileUIContainer, encargado de manejar el perfil del jugador (incluyendo el level)
