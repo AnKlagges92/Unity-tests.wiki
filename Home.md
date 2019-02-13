@@ -2,15 +2,15 @@
 
 * The proyect will be separated in several scenes. 
 * The scripts will be contained in a folder named as the scene
-* The *Project Scrotum* folders contains common assets, that are not being tested here
+* The **Project Scrotum** folders contains common assets, that are not being tested here
 
 ## UI Architecture
 * This is a way of scripting the content of UI panels.
 * This is independant on how the UI panels are called.
 
 ### Pros & Cons
-&#x2705; Allows code reuse at different abstraction levels (UIPart & UIContainer)
-<br/> &#x2705; It's simple to add/remove new components/features
+&#x2705; Allows **code reuse** at different abstraction levels (UIPart & UIContainer)
+<br/> &#x2705; It's simple to add/remove components/features
 <br/> &#x2705; Allows showing in the inspector exactly the required references (without optional/unused references)
 <br/>
 <br/> &#x274C; <span style="color:blue">A little bit of extra code needs to be written</span> 
