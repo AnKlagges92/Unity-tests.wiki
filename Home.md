@@ -5,13 +5,11 @@ Welcome to the Unity-tests wiki!
 * This is independant on how the UI panels are called.
 
 ### Pros & Cons
-+ Allows code reuse at different abstraction levels (UIPart & UIContainer)
-+ It's simple to add/remove new components/features
-+ Allows showing in the inspector exactly the required references (without optional/unused references)
-
-- <span style="color:blue">A little bit of extra code needs to be written</span>
-
-RED APPLE (&#x1F34E;): 
+&#x2705; Allows code reuse at different abstraction levels (UIPart & UIContainer)
+<br/> &#x2705; It's simple to add/remove new components/features
+<br/> &#x2705; Allows showing in the inspector exactly the required references (without optional/unused references)
+<br/>
+<br/> &#x274C; <span style="color:blue">A little bit of extra code needs to be written</span> 
 
 ### How it works?
 UIPart: Encargada de manejar componentes
