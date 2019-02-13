@@ -2,7 +2,7 @@
 
 * The proyect will be separated in several scenes. 
 * The scripts will be contained in a folder named as the scene
-* The 'Project Scrotum' folders contains common assets, that are not being tested here
+* The *Project Scrotum* folders contains common assets, that are not being tested here
 
 ## UI Architecture
 * This is a way of scripting the content of UI panels.
