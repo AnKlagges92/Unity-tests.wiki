@@ -15,8 +15,6 @@
 <br/>
 <br/> &#x274C; <span style="color:blue">A little bit of extra code needs to be written</span> 
 
-
-
 ### How it works?
 class **UIPart**
 * Handles the components behaviour
@@ -27,7 +25,6 @@ class **UIPart**
 <br/> -> [SerializeField] Text _text;
 <br/> -> public void SetText(int level)
 <br/> -> public void SetText(int level, int maxLevel)
-
 
 class **UIController**
 * Subscribe to a single CONCEPT ( Ej: Level )
@@ -41,13 +38,11 @@ class **UIController**
 <br/> -> LevelUIController(Parts parts, bool showMaxLevel)
 <br/> -> public void Setup(LevelTextUIPart levelPart)
 
-
 struct **UIController.Parts**
 * Holds references to ALL POSSIBLE UIParts
 * References could be empty ( i.e: NULL )
 > public struct Parts
 <br/> -> public LevelTextsUIPart LevelText;
-
 
 class **UIContainer** [ OPTIONAL ]
 * Helps dealing with frequent UIParts references
