@@ -36,7 +36,6 @@ class **UIController**
 <br/> -> private bool _showMaxLevel;
 <br/> -> private Parts _parts;
 <br/> -> LevelUIController(Parts parts, bool showMaxLevel)
-<br/> -> public void Setup(LevelTextUIPart levelPart)
 
 struct **UIController.Parts**
 * Holds references to ALL POSSIBLE UIParts
