@@ -31,9 +31,9 @@
 * Se les inyectara los UIPart
 * Tendrá la data relacionada
 > class LevelUIController
-<br/> -> private int _level;
+<br/> -> private Observable<int> _level;
+<br/> -> private Observable<int> _maxLevel;
 <br/> -> public void Setup(LevelTextUIPart levelPart)
-<br/> -> public void OnLevelChange(int level)
 
 **UIContainer**
 * Encargada de manejar una ventana o sección
@@ -41,6 +41,6 @@
 * Tendrá las referencias a otros UIContainer y a las UIPart necesarias para los UIController
 * Permitirá correr corutinas que morirán con el popup.
 > class ProfileUIContainer
-<br/> -> public void Setup(LevelTextUIPart levelPart)
-<br/> -> public void OnLevelChange(int level)
-* Ejemplo: ProfileUIContainer, encargado de manejar el perfil del jugador (incluyendo el level)
+<br/> -> [SerializeField] LevelTextUIPart _levelText;
+<br/> -> private LevelUIController _levelController;
+<br/> -> public void SetupControllers()
