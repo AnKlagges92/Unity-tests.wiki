@@ -18,9 +18,9 @@
 
 
 ### How it works?
-**UIPart**
-* This class handles the components behaviour
-* "Semi" Stateful class
+class **UIPart**
+* Handles the components behaviour
+* "Semi" Stateful
   * Reference to UI components. ( Ej: Text )
   * NO additional states!
 > class LevelTextUIPart
@@ -28,9 +28,9 @@
 <br/> -> public void SetText(int level)
 <br/> -> public void SetText(int level, int maxLevel)
 
-**UIController**
-* This class subscribe to a single CONCEPT ( Ej: Level )
-* Stateful class
+class **UIController**
+* Subscribe to a single CONCEPT ( Ej: Level )
+* Stateful
   * Reference to UIController.Parts
   * Additional configurations ( Ej: ShowMaxLevel )
 * This class needs to check for empty parts ( i.e NULL )
@@ -40,14 +40,14 @@
 <br/> -> LevelUIController(Parts parts, bool showMaxLevel)
 <br/> -> public void Setup(LevelTextUIPart levelPart)
 
-**UIController.Parts**
-* This struct holds references to ALL POSSIBLE UIParts
+struct **UIController.Parts**
+* Holds references to ALL POSSIBLE UIParts
 * References could be empty ( i.e: NULL )
 > public struct Parts
 <br/> -> public LevelTextsUIPart LevelText;
 
-**UIContainer** [ OPTIONAL ]
-* This class helps dealing with frequent UIParts references
+class **UIContainer** [ OPTIONAL ]
+* Helps dealing with frequent UIParts references
 * This class is needed for PREFABs
 * "Semi" Stateful class
   * Reference to UIPart
