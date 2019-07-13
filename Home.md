@@ -49,7 +49,7 @@ struct **UIController.Parts**
 class **UIContainer** [ OPTIONAL ]
 * Helps dealing with frequent UIParts references
 * This class is needed for PREFABs
-* "Semi" Stateful class
+* "Semi" Stateful
   * Reference to UIPart
   * Reference to UIController
   * Reference to nested UIContainer
