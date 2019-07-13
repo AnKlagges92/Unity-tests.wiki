@@ -19,35 +19,42 @@
 
 ### How it works?
 **UIPart**
-* This class handles the components
-* HOW is change being handled?
-* Stateful class - Reference to UI components
+* This class handles the components behaviour
+* "Semi" Stateful class
+  * Reference to UI components. ( Ej: Text )
+  * NO additional states!
 > class LevelTextUIPart
 <br/> -> [SerializeField] Text _text;
 <br/> -> public void SetText(int level)
 <br/> -> public void SetText(int level, int maxLevel)
 
 **UIController**
-* This class handles a single CONCEPT
-* WHEN is change being triggered?
-* Subscribe to Events, ObservableValue, etc..
-* Stateful class - Reference to UIController.Parts
+* This class subscribe to a single CONCEPT ( Ej: Level )
+* Stateful class
+  * Reference to UIController.Parts
+  * Additional configurations ( Ej: ShowMaxLevel )
+* This class needs to check for empty parts ( i.e NULL )
 > class LevelUIController
-<br/> -> private Observable<int> _level;
-<br/> -> private Observable<int> _maxLevel;
+<br/> -> private bool _showMaxLevel;
+<br/> -> private Parts _parts;
+<br/> -> LevelUIController(Parts parts, bool showMaxLevel)
 <br/> -> public void Setup(LevelTextUIPart levelPart)
 
 **UIController.Parts**
-* This stuct holds reference to ALL POSSIBLE UIParts
+* This struct holds references to ALL POSSIBLE UIParts
 * References could be empty ( i.e: NULL )
 > public struct Parts
 <br/> -> public LevelTextsUIPart LevelText;
 
-**UIContainer**
-* Stateful class ( Referencias a UIPart, UIController & UIContainer )
-* Encargada de manejar una ventana o sección
-* Permitirá correr corutinas que morirán con el popup.
-> class ProfileUIContainer : MonoBehaviour
-<br/> -> [SerializeField] LevelTextUIPart _levelText;
-<br/> -> private LevelUIController _levelController;
-<br/> -> public void SetupControllers()
+**UIContainer** [ OPTIONAL ]
+* This class helps dealing with frequent UIParts references
+* This class is needed for PREFABs
+* "Semi" Stateful class
+  * Reference to UIPart
+  * Reference to UIController
+  * Reference to nested UIContainer
+  * NO additional states!
+> class LevelUIContainer : MonoBehaviour
+<br/> -> [SerializeField] LevelTextUIPart _text;
+<br/> -> private LevelUIController _controller;
+<br/> -> public void SetupController()
