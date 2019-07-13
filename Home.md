@@ -23,11 +23,13 @@
 * Tendrán las referencias a los componentes
 * Permitirán manejar (idealmente) una única acción
 * Ejemplo: LevelTextUIPart, encargado de escribir el nivel en un texto 
+
 **UIController**
 * Encargada de manejar un único concepto  
 * Se les inyectara los UIPart
 * Tendrá la data relacionada
 * Ejemplo: LevelUIController, encargado de mostrar el nivel
+
 **UIContainer**
 * Encargada de manejar una ventana o sección
 * Heredará de MonoBehaviour
