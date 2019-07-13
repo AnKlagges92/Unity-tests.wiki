@@ -19,6 +19,7 @@
 
 ### How it works?
 **UIPart**
+* Stateless class
 * Encargada de manejar componentes
 * Tendrán las referencias a los componentes
 * Permitirán manejar (idealmente) una única acción
@@ -27,20 +28,25 @@
 <br/> -> public void SetText(int level, int maxLevel)
 
 **UIController**
-* Encargada de manejar un único concepto  
-* Se les inyectara los UIPart
-* Tendrá la data relacionada
+* This class handles a single CONCEPT
+* Subscribe to Events, ObservableValue, etc..
+* Stateful class - Reference to UIController.Parts
+* Dependancy Injection - UIParts are injected
 > class LevelUIController
 <br/> -> private Observable<int> _level;
 <br/> -> private Observable<int> _maxLevel;
 <br/> -> public void Setup(LevelTextUIPart levelPart)
 
+**UIController.Parts**
+* This class handles the STATE of the UIController
+* Statefull class - Reference to ALL possible UIParts
+* Dependancy Injection - UIParts are injected
+
 **UIContainer**
+* Stateful class ( Referencias a UIPart, UIController & UIContainer )
 * Encargada de manejar una ventana o sección
-* Heredará de MonoBehaviour
-* Tendrá las referencias a otros UIContainer y a las UIPart necesarias para los UIController
 * Permitirá correr corutinas que morirán con el popup.
-> class ProfileUIContainer
+> class ProfileUIContainer : MonoBehaviour
 <br/> -> [SerializeField] LevelTextUIPart _levelText;
 <br/> -> private LevelUIController _levelController;
 <br/> -> public void SetupControllers()
