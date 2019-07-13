@@ -19,28 +19,29 @@
 
 ### How it works?
 **UIPart**
-* Stateless class
-* Encargada de manejar componentes
-* Tendrán las referencias a los componentes
-* Permitirán manejar (idealmente) una única acción
+* This class handles the components
+* HOW is change being handled?
+* Stateful class - Reference to UI components
 > class LevelTextUIPart
+<br/> -> [SerializeField] Text _text;
 <br/> -> public void SetText(int level)
 <br/> -> public void SetText(int level, int maxLevel)
 
 **UIController**
 * This class handles a single CONCEPT
+* WHEN is change being triggered?
 * Subscribe to Events, ObservableValue, etc..
 * Stateful class - Reference to UIController.Parts
-* Dependancy Injection - UIParts are injected
 > class LevelUIController
 <br/> -> private Observable<int> _level;
 <br/> -> private Observable<int> _maxLevel;
 <br/> -> public void Setup(LevelTextUIPart levelPart)
 
 **UIController.Parts**
-* This class handles the STATE of the UIController
-* Statefull class - Reference to ALL possible UIParts
-* Dependancy Injection - UIParts are injected
+* This stuct holds reference to ALL POSSIBLE UIParts
+* References could be empty ( i.e: NULL )
+> public struct Parts
+<br/> -> public LevelTextsUIPart LevelText;
 
 **UIContainer**
 * Stateful class ( Referencias a UIPart, UIController & UIContainer )
