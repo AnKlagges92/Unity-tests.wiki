@@ -41,10 +41,10 @@ class **UIController**
 struct **UIController.Parts**
 * Holds references to ALL POSSIBLE UIParts
 * References could be empty ( i.e: NULL )
-> public struct Parts
+> struct Parts
 <br/> -> public LevelTextsUIPart LevelText;
 
-class **UIContainer** [ OPTIONAL ]
+class **UIContainer** : MonoBehaviour [ OPTIONAL ]
 * Helps dealing with frequent UIParts references
 * This class is needed for PREFABs
 * "Semi" Stateful
