@@ -20,7 +20,7 @@ class **UIPart**
 * Handles the components behaviour
 * Stateful
   * Reference to UI components. ( Ej: Text )
-  * Additional configurations ( Ej: ShowMaxLevel )
+  * Additional configurations ( Ej: ShowMaxAmount )
 > class AmountUIPart
 <br/> -> [SerializeField] Text _amountText;
 <br/> -> [SerializeField] Text _maxAmountText;
