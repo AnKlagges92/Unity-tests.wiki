@@ -21,10 +21,10 @@ class **UIPart**
 * Stateful
   * Reference to UI components. ( Ej: Text )
   * Additional configurations ( Ej: ShowMaxLevel )
-> class LevelTextUIPart
-<br/> -> [SerializeField] Text _text;
-<br/> -> public void SetText(int level)
-<br/> -> public void SetText(int level, int maxLevel)
+> class AmountUIPart
+<br/> -> [SerializeField] Text _amountText;
+<br/> -> [SerializeField] Text _maxAmountText;
+<br/> -> public void Set(int amount, int maxAmount = 0)
 
 class **UIController**
 * Subscribe to a single CONCEPT ( Ej: Level )
@@ -41,7 +41,7 @@ struct **UIController.Parts**
 * Holds references to ALL POSSIBLE UIParts
 * References could be empty ( i.e: NULL )
 > struct Parts
-<br/> -> public LevelTextsUIPart LevelText;
+<br/> -> public AmountUIPart LevelAmount;
 
 class **UIContainer** : MonoBehaviour [ OPTIONAL ]
 * Helps dealing with frequent UIParts references
@@ -52,6 +52,6 @@ class **UIContainer** : MonoBehaviour [ OPTIONAL ]
   * Reference to nested UIContainer
   * NO additional states!
 > class LevelUIContainer : MonoBehaviour
-<br/> -> [SerializeField] LevelTextUIPart _text;
+<br/> -> [SerializeField] AmountUIPart _levelAmount;
 <br/> -> private LevelUIController _controller;
 <br/> -> public void SetupController()
