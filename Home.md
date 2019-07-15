@@ -18,9 +18,9 @@
 ### How it works?
 class **UIPart**
 * Handles the components behaviour
-* "Semi" Stateful
+* Stateful
   * Reference to UI components. ( Ej: Text )
-  * NO additional states!
+  * Additional configurations ( Ej: ShowMaxLevel )
 > class LevelTextUIPart
 <br/> -> [SerializeField] Text _text;
 <br/> -> public void SetText(int level)
@@ -30,12 +30,12 @@ class **UIController**
 * Subscribe to a single CONCEPT ( Ej: Level )
 * Stateful
   * Reference to UIController.Parts
-  * Additional configurations ( Ej: ShowMaxLevel )
+  * Additional configurations ( Ej: Style )
 * This class needs to check for empty parts ( i.e NULL )
 > class LevelUIController
-<br/> -> private bool _showMaxLevel;
+<br/> -> private UIStyle _style; // Subclass of LevelUIController
 <br/> -> private Parts _parts;
-<br/> -> LevelUIController(Parts parts, bool showMaxLevel)
+<br/> -> LevelUIController(Parts parts, bool style)
 
 struct **UIController.Parts**
 * Holds references to ALL POSSIBLE UIParts
