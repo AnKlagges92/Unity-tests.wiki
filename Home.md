@@ -33,9 +33,9 @@ class **UIController**
   * Additional configurations ( Ej: Style )
 * This class needs to check for empty parts ( i.e NULL )
 > class LevelUIController
-<br/> -> private UIStyle _style; // Subclass of LevelUIController
+<br/> -> private UIStyle _style; // struct LevelUIController.UIStyle
 <br/> -> private Parts _parts;
-<br/> -> LevelUIController(Parts parts, bool style)
+<br/> -> LevelUIController(Parts parts, UIStyle style)
 
 struct **UIController.Parts**
 * Holds references to ALL POSSIBLE UIParts
