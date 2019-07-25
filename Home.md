@@ -34,29 +34,32 @@
 <br/> -> private LevelUIController _controller;
 <br/> -> public void SetupController()
 
-**UIPart**
-* Script that handles UI component or components.
-* Game independant, can be reused.
-* Contain references to UI components. ( e.g. Text )
-* Can contain references to configurations. ( e.g. ShowMaxAmount )
-> class AmountUIPart
-<br/> -> [SerializeField] Text _amountText;
-<br/> -> [SerializeField] Text _maxAmountText;
-<br/> -> public void Set(int amount, int maxAmount = 0)
-
 **UIController**
 * Script that handles a game concept/system ( e.g. Level )
-* Parts dependency can be injected
+* *UIPart* dependency can be injected
 * Configuration dependencies can be injected ( e.g Style )
-* Safe access, there's no need to check for empty parts ( i.e. null )
+* Safe access, references can't be empty ( i.e. null )
 > class LevelUIController
 <br/> -> private UIStyle _style; // struct LevelUIController.UIStyle
 <br/> -> private Parts _parts;
 <br/> -> LevelUIController(Parts parts, UIStyle style)
 
-struct **UIController.Parts**
-* Holds references to ALL POSSIBLE UIParts
-* References could be empty ( i.e: NULL )
+**UIController.Parts**
+* Inspector data that is used by the *UIController*s
+* Can configure different setup of fields to support multiple *UIContainer*s
+* Contain references to *UIPart*s
+* Unsafe access, references could be empty ( i.e: null )
 > [Serializable]
-<br/>public classParts
+<br/>class Parts
 <br/> -> public AmountUIPart LevelAmount;
+
+**UIPart**
+* Script that handles *Component*/s.
+* Game independant, can be reused.
+* Contain references to *Component*/s. ( e.g. UI.Text )
+* Can contain references to configurations. ( e.g. ShowMaxAmount )
+>[Serializable]
+<br/>class AmountUIPart
+<br/> -> [SerializeField] Text _amountText;
+<br/> -> [SerializeField] Text _maxAmountText;
+<br/> -> public void Set(int amount, int maxAmount = 0)
