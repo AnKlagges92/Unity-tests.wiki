@@ -6,7 +6,8 @@
 
 ## UI Architecture
 * This is a way of scripting the content of UI panels.
-* This is independant on how the UI panels are called.
+* This is independant on how the UI panels are called. (i.e. UIManager)
+* Most useful when building scripts that are used several times on different prefabs.
 
 ### Pros & Cons
 &#x2714; **Less code duplication** Controller handle all variations on the same script.
