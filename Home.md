@@ -12,7 +12,6 @@
 &#x2714; **Less duplicate code**
 <br/> &#x2714; **Code reuse** Parts should be game independant
 <br/> &#x2714; **Separations of concerns** Part/Controller/Container handles components/concepts/UI
-<br/> &#x2714; It's simple to add/remove components/features
 <br/> &#x2714; **Less innecesary fields** in the inspector.
 <br/> &#x2714; **Centralization of references**
 <br/> &#x2714; **Knowledge of prefabs variations** in code
