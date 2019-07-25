@@ -10,7 +10,7 @@
 
 ### Pros & Cons
 &#x2705; Allows **code reuse** at different abstraction levels (UIPart & UIContainer)
-<br/> &#x2705; It's simple to add/remove components/features
+<br/> &#x2714; It's simple to add/remove components/features
 <br/> &#x2705; Allows showing in the inspector exactly the required references (without optional/unused references)
 <br/>
 <br/> &#x274C; <span style="color:blue">A little bit of extra code needs to be written</span> 
