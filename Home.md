@@ -17,7 +17,7 @@
 <br/> &#x2714; **Centralization of references**
 <br/> &#x2714; **Knowledge of prefabs variations** in code
 <br/>
-<br/> &#x274C; <span style="color:blue">A little bit of extra code needs to be written</span> 
+<br/> &#x274C; A little bit of extra code needs to be written
 
 ### How it works?
 class **UIPart**
