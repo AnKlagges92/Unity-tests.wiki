@@ -1,8 +1,8 @@
 # Welcome to the Unity-tests wiki!
 
 * The proyect will be separated in several scenes. 
-* The scripts will be contained in a folder named as the scene
-* The **Project Scrotum** folders contains common assets, that are not being tested here
+* The scripts will be contained in a folder named as the scene.
+* The **Project Scrotum** folders contains common assets, that are not being tested here.
 
 ## UI Architecture
 * This is a way of scripting the content of UI panels.
@@ -23,11 +23,11 @@
 ### How it works?
 
 **UIContainer**
-* MonoBehaviour that handles a panel or prefab
-* Build *UIController*s
-* Contain references to all *UIPart*s
-* Can contain references to nested *UIContainer*s ( e.g. CharacterPanel ---> LevelUIContainer )
-* Can Contain references to configuration ( e.g. Type )
+* MonoBehaviour that handles a panel or prefab.
+* Build *UIController*s.
+* Contain references to all *UIPart*s.
+* Can contain references to nested *UIContainer*s. ( e.g. CharacterPanel ---> LevelUIContainer )
+* Can Contain references to configuration. ( e.g. Type )
 > class LevelUIContainer : MonoBehaviour
 <br/> -> [SerializeField] AmountUIPart _levelAmount;
 <br/> -> private LevelUIController _controller;
@@ -35,10 +35,10 @@
 <br/>
 
 **UIController**
-* Script that handles a game concept/system ( e.g. Level )
-* *UIPart* dependency can be injected
-* Configuration dependencies can be injected ( e.g Style )
-* Safe access, references can't be empty ( i.e. null )
+* Script that handles a game concept/system. ( e.g. Level )
+* *UIPart* dependency can be injected.
+* Configuration dependencies can be injected. ( e.g Style )
+* Safe access, references can't be empty. ( i.e. null )
 > class LevelUIController
 <br/> -> private Parts _parts;
 <br/> -> private UIStyle _style;
@@ -47,10 +47,10 @@
 <br/>
 
 **UIController.Parts**
-* Inspector data that is used by the *UIController*s
-* Can configure different setup of fields to support multiple *UIContainer*s
-* Contain references to *UIPart*s
-* Unsafe access, references could be empty ( i.e: null )
+* Inspector data that is used by the *UIController*s.
+* Can configure different setup of fields to support multiple *UIContainer*s.
+* Contain references to *UIPart*s.
+* Unsafe access, references could be empty. ( i.e: null )
 > [Serializable]
 <br/>class Parts
 <br/> -> public AmountUIPart LevelAmount;
@@ -69,8 +69,9 @@
 <br/>
 
 **UIPartsDrawer** [OPTIONAL]
-* Script that handles the inspector visualization
-* Require name syncronization with *UIController.Parts*
+* Script that handles the inspector visualization.
+* Require name syncronization with *UIController.Parts*.
+* Can ihnerit from BaseUIPartsDrawer, which support the type field. ( e.g. EEditor _fields )
 > [CustomPropertyDrawer(typeof(LevelUIController.Parts), true)]
 <br/>class LevelUIPartsDrawer : BaseUIPartsDrawer
 <br/> -> private const string kLevelAmountField = "LevelAmount";
