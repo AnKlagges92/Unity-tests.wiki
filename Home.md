@@ -13,7 +13,7 @@
 <br/> &#x2714; **Code reuse** Parts are game independant.
 <br/> &#x2714; **Separations of concerns** Part/Controller/Container handle components/concepts/UI.
 <br/> &#x2714; **Less innecesary fields** in the inspector.
-<br/> &#x2714; **Centralization**. Containers holds all references and configurations.
+<br/> &#x2714; **Centralization**. Containers have all references and configurations.
 <br/> &#x2714; **Knowledge of prefabs variations** in code.
 <br/>
 <br/> &#x274C; **Require a slight setup**. Controller and container are always needed. 
