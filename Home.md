@@ -6,4 +6,3 @@
 
 ## Projects
 * [UI Architecture](wiki/UI-Architecture)
-[[https://github.com/AnKlagges92/Unity-tests/wiki/UI-Architecture](UI Architecture)]
