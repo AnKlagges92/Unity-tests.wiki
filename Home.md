@@ -17,7 +17,9 @@
 <br/> &#x2714; **Centralization of references**
 <br/> &#x2714; **Knowledge of prefabs variations** in code
 <br/>
-<br/> &#x274C; A little bit of extra code needs to be written
+<br/> &#x274C; **Require a slight setup** (Controller and containers) 
+<br/> &#x274C; **Require drawers** for a smooth visualization [OPTIONAL]
+<br/> &#x274C; **Require maintenance** of fields names for prefabs variations (Only when more than 1 variation)
 
 ### How it works?
 class **UIPart**
