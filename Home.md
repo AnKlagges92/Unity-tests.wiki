@@ -5,4 +5,4 @@
 * The **Project Scrotum** folders contains common assets, that are not being tested here.
 
 ## Projects
-* UI Architecture
+* [https://github.com/AnKlagges92/Unity-tests/wiki/UI-Architecture] (UI Architecture)
