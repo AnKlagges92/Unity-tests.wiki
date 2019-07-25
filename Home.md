@@ -18,7 +18,7 @@
 <br/> &#x2714; **Knowledge of prefabs variations** in code.
 <br/>
 <br/> &#x274C; **Require a slight setup**. Controller and container are always needed. 
-<br/> &#x274C; **Require name syncronization** of fields for prefabs variations. (Required only when more than 1 type)
+<br/> &#x274C; **Require name syncronization** of fields for prefabs variations. (Only when more than 1 type)
 
 ### How it works?
 
