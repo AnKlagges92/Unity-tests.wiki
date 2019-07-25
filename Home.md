@@ -66,6 +66,7 @@
 <br/> -> [SerializeField] Text _amountText;
 <br/> -> [SerializeField] Text _maxAmountText;
 <br/> -> public void Set(int amount, int maxAmount)
+<br/>
 
 **UIPartsDrawer** [OPTIONAL]
 * Script that handles the inspector visualization
