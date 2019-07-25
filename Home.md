@@ -24,31 +24,31 @@
 ### How it works?
 
 **UIContainer**
-* Can contain references to nested *UIContainer*s
-* Setup *UIController*s to access *UIPart*s
+* MonoBehaviour that handles a panel or prefab
+* Build *UIController*s
 * Contain references to all *UIPart*s
-* Contain references to general configuration (e.g. Type)
+* Can contain references to nested *UIContainer*s ( e.g. CharacterPanel ---> LevelUIContainer )
+* Can Contain references to configuration ( e.g. Type )
 > class LevelUIContainer : MonoBehaviour
 <br/> -> [SerializeField] AmountUIPart _levelAmount;
 <br/> -> private LevelUIController _controller;
 <br/> -> public void SetupController()
 
 **UIPart**
-* Handles the components behaviour
-* Stateful
-  * Reference to UI components. ( Ej: Text )
-  * Additional LOCAL configurations ( Ej: ShowMaxAmount )
+* Script that handles UI component or components.
+* Game independant, can be reused.
+* Contain references to UI components. ( e.g. Text )
+* Can contain references to configurations. ( e.g. ShowMaxAmount )
 > class AmountUIPart
 <br/> -> [SerializeField] Text _amountText;
 <br/> -> [SerializeField] Text _maxAmountText;
 <br/> -> public void Set(int amount, int maxAmount = 0)
 
 **UIController**
-* Subscribe to a single CONCEPT ( Ej: Level )
-* Stateful
-  * Reference to UIController.Parts
-  * Additional configurations ( Ej: Style )
-* This class needs to check for empty parts ( i.e NULL )
+* Script that handles a game concept/system ( e.g. Level )
+* Parts dependency can be injected
+* Configuration dependencies can be injected ( e.g Style )
+* Safe access, there's no need to check for empty parts ( i.e. null )
 > class LevelUIController
 <br/> -> private UIStyle _style; // struct LevelUIController.UIStyle
 <br/> -> private Parts _parts;
@@ -57,5 +57,6 @@
 struct **UIController.Parts**
 * Holds references to ALL POSSIBLE UIParts
 * References could be empty ( i.e: NULL )
-> struct Parts
+> [Serializable]
+<br/>public classParts
 <br/> -> public AmountUIPart LevelAmount;
