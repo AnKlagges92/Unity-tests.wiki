@@ -30,7 +30,7 @@
 * Can contain references to nested *UIContainer*s ( e.g. CharacterPanel ---> LevelUIContainer )
 * Can Contain references to configuration ( e.g. Type )
 <details>
-<Summary>**Script**: LevelUIContainer</Summary>
+<Summary>Script: LevelUIContainer</Summary>
 > class LevelUIContainer : MonoBehaviour
 <br/> -> [SerializeField] AmountUIPart _levelAmount;
 <br/> -> private LevelUIController _controller;
@@ -44,7 +44,7 @@
 * Configuration dependencies can be injected ( e.g Style )
 * Safe access, references can't be empty ( i.e. null )
 <details>
-<Summary>**Script**: LevelUIController</Summary>
+<Summary>Script: LevelUIController</Summary>
 > class LevelUIController
 <br/> -> private UIStyle _style; // struct LevelUIController.UIStyle
 <br/> -> private Parts _parts;
@@ -58,7 +58,7 @@
 * Contain references to *UIPart*s
 * Unsafe access, references could be empty ( i.e: null )
 <details>
-<Summary>**Script**: Parts</Summary>
+<Summary>Script: Parts</Summary>
 > [Serializable]
 <br/>class Parts
 <br/> -> public AmountUIPart LevelAmount;
@@ -71,7 +71,7 @@
 * Contain references to *Component*/s. ( e.g. UI.Text )
 * Can contain references to configurations. ( e.g. ShowMaxAmount )
 <details>
-<Summary>**Script**: AmountUIPart</Summary>
+<Summary>Script: AmountUIPart</Summary>
 >[Serializable]
 <br/>class AmountUIPart
 <br/> -> [SerializeField] Text _amountText;
