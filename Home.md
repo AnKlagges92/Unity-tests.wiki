@@ -30,7 +30,7 @@
 * Can contain references to nested *UIContainer*s ( e.g. CharacterPanel ---> LevelUIContainer )
 * Can Contain references to configuration ( e.g. Type )
 <details>
-<Summary>LevelUIContainer.cs</Summary>
+<Summary>Script: LevelUIContainer</Summary>
 > class LevelUIContainer : MonoBehaviour
 <br/> -> [SerializeField] AmountUIPart _levelAmount;
 <br/> -> private LevelUIController _controller;
@@ -43,10 +43,13 @@
 * *UIPart* dependency can be injected
 * Configuration dependencies can be injected ( e.g Style )
 * Safe access, references can't be empty ( i.e. null )
+<details>
+<Summary>Script: LevelUIController</Summary>
 > class LevelUIController
 <br/> -> private UIStyle _style; // struct LevelUIController.UIStyle
 <br/> -> private Parts _parts;
 <br/> -> LevelUIController(Parts parts, UIStyle style)
+</details>
 <br/>
 
 **UIController.Parts**
@@ -54,9 +57,12 @@
 * Can configure different setup of fields to support multiple *UIContainer*s
 * Contain references to *UIPart*s
 * Unsafe access, references could be empty ( i.e: null )
+<details>
+<Summary>Script: Parts</Summary>
 > [Serializable]
 <br/>class Parts
 <br/> -> public AmountUIPart LevelAmount;
+</details>
 <br/>
 
 **UIPart**
@@ -64,8 +70,11 @@
 * Game independant, can be reused.
 * Contain references to *Component*/s. ( e.g. UI.Text )
 * Can contain references to configurations. ( e.g. ShowMaxAmount )
+<details>
+<Summary>Script: AmountUIPart</Summary>
 >[Serializable]
 <br/>class AmountUIPart
 <br/> -> [SerializeField] Text _amountText;
 <br/> -> [SerializeField] Text _maxAmountText;
 <br/> -> public void Set(int amount, int maxAmount = 0)
+</details/
