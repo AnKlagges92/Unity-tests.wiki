@@ -9,9 +9,9 @@
 * This is independant on how the UI panels are called.
 
 ### Pros & Cons
-&#x2714; **Less duplicate code**
+&#x2714; **Less code duplication** Controller handle all variations on the same script
 <br/> &#x2714; **Code reuse** Parts should be game independant
-<br/> &#x2714; **Separations of concerns** Part/Controller/Container handles components/concepts/UI
+<br/> &#x2714; **Separations of concerns** Part/Controller/Container handle components/concepts/UI
 <br/> &#x2714; **Less innecesary fields** in the inspector.
 <br/> &#x2714; **Centralization of references**
 <br/> &#x2714; **Knowledge of prefabs variations** in code
