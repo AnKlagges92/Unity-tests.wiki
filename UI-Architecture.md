@@ -1,3 +1,4 @@
+# General description
 * This is a way of scripting the content of UI panels.
 * This is independant on how the UI panels are called. (i.e. UIManager)
 * Most useful when building scripts that are used several times on different prefabs.
