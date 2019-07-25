@@ -10,7 +10,7 @@
 
 ### Pros & Cons
 &#x2714; **Code reuse**
-* Parts are game independant at different abstraction levels (UIPart & UIContainer)
+Parts are game independant at different abstraction levels (UIPart & UIContainer)
 <br/> &#x2714; It's simple to add/remove components/features
 <br/> &#x2714; Allows showing in the inspector exactly the required references (without optional/unused references)
 <br/>
