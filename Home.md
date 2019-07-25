@@ -9,9 +9,9 @@
 * This is independant on how the UI panels are called.
 
 ### Pros & Cons
-* &#x2714; **Code reuse**
-Parts are game independant at different abstraction levels (UIPart & UIContainer)
-<br/> &#x2714; It's simple to add/remove components/features
+&#x2714; **Code reuse**
+* Parts are game independant at different abstraction levels (UIPart & UIContainer)
+&#x2714; It's simple to add/remove components/features
 <br/> &#x2714; Allows showing in the inspector exactly the required references (without optional/unused references)
 <br/>
 <br/> &#x274C; <span style="color:blue">A little bit of extra code needs to be written</span> 
