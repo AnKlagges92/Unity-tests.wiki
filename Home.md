@@ -71,7 +71,7 @@
 **UIPartsDrawer** [OPTIONAL]
 * Script that handles the inspector visualization.
 * Require name syncronization with *UIController.Parts*.
-* Can ihnerit from BaseUIPartsDrawer, which support the type field. ( e.g. EEditor _fields )
+* Can ihnerit from BaseUIPartsDrawer, which support the type field. ( e.g. EEditor _types )
 > [CustomPropertyDrawer(typeof(LevelUIController.Parts), true)]
 <br/>class LevelUIPartsDrawer : BaseUIPartsDrawer
 <br/> -> private const string kLevelAmountField = "LevelAmount";
