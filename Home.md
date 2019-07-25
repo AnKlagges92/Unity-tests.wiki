@@ -10,7 +10,7 @@
 
 ### Pros & Cons
 &#x2714; **Less code duplication** Controller handle all variations on the same script
-<br/> &#x2714; **Code reuse** Parts should be game independant
+<br/> &#x2714; **Code reuse** Parts are game independant
 <br/> &#x2714; **Separations of concerns** Part/Controller/Container handle components/concepts/UI
 <br/> &#x2714; **Less innecesary fields** in the inspector.
 <br/> &#x2714; **Centralization of references**
