@@ -29,10 +29,12 @@
 * Contain references to all *UIPart*s
 * Can contain references to nested *UIContainer*s ( e.g. CharacterPanel ---> LevelUIContainer )
 * Can Contain references to configuration ( e.g. Type )
+<details>
 > class LevelUIContainer : MonoBehaviour
 <br/> -> [SerializeField] AmountUIPart _levelAmount;
 <br/> -> private LevelUIController _controller;
 <br/> -> public void SetupController()
+</details>
 <br/>
 
 **UIController**
