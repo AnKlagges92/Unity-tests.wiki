@@ -9,11 +9,13 @@
 * This is independant on how the UI panels are called.
 
 ### Pros & Cons
-<br/> &#x2714; **Code reuse**Parts are game independant at different abstraction levels (UIPart & UIContainer)
-<br/> &#x2714; **Separations of concerns** Parts/controller/containers handles components/concepts/UI
+&#x2714; **Less duplicate code**
+<br/> &#x2714; **Code reuse** Parts should be game independant
+<br/> &#x2714; **Separations of concerns** Part/Controller/Container handles components/concepts/UI
 <br/> &#x2714; It's simple to add/remove components/features
 <br/> &#x2714; **Less innecesary fields** in the inspector.
 <br/> &#x2714; **Centralization of references**
+<br/> &#x2714; **Knowledge of prefabs variations** in code
 <br/>
 <br/> &#x274C; <span style="color:blue">A little bit of extra code needs to be written</span> 
 
