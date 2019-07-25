@@ -1,6 +1,6 @@
 ## Introduction
 * This is a way of scripting the content of UI panels.
-* This is independant on how the UI panels are called. (i.e. UIManager)
+* This is independant on how the UI panels are called. ( i.e. UIManager )
 * Most useful when building scripts that are used several times on different prefabs.
 
 ## Pros & Cons
@@ -12,7 +12,7 @@
 <br/> &#x2714; **Knowledge of prefabs variations** in code.
 <br/>
 <br/> &#x274C; **Require a slight setup**. Controller and container are always needed. 
-<br/> &#x274C; **Require name syncronization** of fields for prefabs variations. (Only when more than 1 type)
+<br/> &#x274C; **Require name syncronization** of fields for prefabs variations. ( Only when more than 1 type )
 
 ## How it works?
 
