@@ -33,7 +33,7 @@
 <br/> -> [SerializeField] AmountUIPart _levelAmount;
 <br/> -> private LevelUIController _controller;
 <br/> -> public void SetupController()
-
+<br/>
 **UIController**
 * Script that handles a game concept/system ( e.g. Level )
 * *UIPart* dependency can be injected
@@ -43,7 +43,7 @@
 <br/> -> private UIStyle _style; // struct LevelUIController.UIStyle
 <br/> -> private Parts _parts;
 <br/> -> LevelUIController(Parts parts, UIStyle style)
-
+<br/>
 **UIController.Parts**
 * Inspector data that is used by the *UIController*s
 * Can configure different setup of fields to support multiple *UIContainer*s
@@ -52,7 +52,7 @@
 > [Serializable]
 <br/>class Parts
 <br/> -> public AmountUIPart LevelAmount;
-
+<br/>
 **UIPart**
 * Script that handles *Component*/s.
 * Game independant, can be reused.
