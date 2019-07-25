@@ -9,16 +9,16 @@
 * This is independant on how the UI panels are called.
 
 ### Pros & Cons
-&#x2714; **Less code duplication** Controller handle all variations on the same script
-<br/> &#x2714; **Code reuse** Parts are game independant
-<br/> &#x2714; **Separations of concerns** Part/Controller/Container handle components/concepts/UI
+&#x2714; **Less code duplication** Controller handle all variations on the same script.
+<br/> &#x2714; **Code reuse** Parts are game independant.
+<br/> &#x2714; **Separations of concerns** Part/Controller/Container handle components/concepts/UI.
 <br/> &#x2714; **Less innecesary fields** in the inspector.
-<br/> &#x2714; **Centralization of references**
-<br/> &#x2714; **Knowledge of prefabs variations** in code
+<br/> &#x2714; **Centralization**. Containers holds all references and configurations.
+<br/> &#x2714; **Knowledge of prefabs variations** in code.
 <br/>
-<br/> &#x274C; **Require a slight setup** (Controller and containers) 
-<br/> &#x274C; **Require drawers** for a smooth visualization [OPTIONAL]
-<br/> &#x274C; **Require maintenance** of fields names for prefabs variations (Only when more than 1 variation)
+<br/> &#x274C; **Require a slight setup**. Controller and container are always needed. 
+<br/> &#x274C; **Require drawers** for a smooth visualization. [OPTIONAL]
+<br/> &#x274C; **Require maintenance** of fields names for prefabs variations. (Only when more than 1 variation)
 
 ### How it works?
 class **UIPart**
