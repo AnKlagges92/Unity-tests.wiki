@@ -18,7 +18,6 @@
 <br/> &#x2714; **Knowledge of prefabs variations** in code.
 <br/>
 <br/> &#x274C; **Require a slight setup**. Controller and container are always needed. 
-<br/> &#x274C; **Require drawers** for a smooth visualization. [OPTIONAL]
 <br/> &#x274C; **Require name syncronization** of fields for prefabs variations. (Required only when more than 1 type)
 
 ### How it works?
@@ -66,11 +65,12 @@
 <br/>class AmountUIPart
 <br/> -> [SerializeField] Text _amountText;
 <br/> -> [SerializeField] Text _maxAmountText;
-<br/> -> public void Set(int amount, int maxAmount = 0)
+<br/> -> public void Set(int amount, int maxAmount)
 
-**UIPartsDrawer**
+**UIPartsDrawer** [OPTIONAL]
 * Script that handles the inspector visualization
 * Require name syncronization with *UIController.Parts*
 > [CustomPropertyDrawer(typeof(LevelUIController.Parts), true)]
 <br/>class LevelUIPartsDrawer : BaseUIPartsDrawer
+<br/> -> private const string kLevelAmountField = "LevelAmount";
 <br/> -> protected override string[] GetFields(int type)
