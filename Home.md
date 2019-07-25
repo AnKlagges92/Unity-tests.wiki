@@ -30,6 +30,7 @@
 * Can contain references to nested *UIContainer*s ( e.g. CharacterPanel ---> LevelUIContainer )
 * Can Contain references to configuration ( e.g. Type )
 <details>
+<Summary>LevelUIContainer.cs</Summary>
 > class LevelUIContainer : MonoBehaviour
 <br/> -> [SerializeField] AmountUIPart _levelAmount;
 <br/> -> private LevelUIController _controller;
