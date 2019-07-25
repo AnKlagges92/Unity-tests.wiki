@@ -22,7 +22,18 @@
 <br/> &#x274C; **Require maintenance** of fields names for prefabs variations. (Only when more than 1 variation)
 
 ### How it works?
-class **UIPart**
+
+**UIContainer**
+* Can contain references to nested *UIContainer*s
+* Setup *UIController*s to access *UIPart*s
+* Contain references to all *UIPart*s
+* Contain references to general configuration (e.g. Type)
+> class LevelUIContainer : MonoBehaviour
+<br/> -> [SerializeField] AmountUIPart _levelAmount;
+<br/> -> private LevelUIController _controller;
+<br/> -> public void SetupController()
+
+**UIPart**
 * Handles the components behaviour
 * Stateful
   * Reference to UI components. ( Ej: Text )
@@ -32,7 +43,7 @@ class **UIPart**
 <br/> -> [SerializeField] Text _maxAmountText;
 <br/> -> public void Set(int amount, int maxAmount = 0)
 
-class **UIController**
+**UIController**
 * Subscribe to a single CONCEPT ( Ej: Level )
 * Stateful
   * Reference to UIController.Parts
@@ -48,16 +59,3 @@ struct **UIController.Parts**
 * References could be empty ( i.e: NULL )
 > struct Parts
 <br/> -> public AmountUIPart LevelAmount;
-
-class **UIContainer** : MonoBehaviour [ OPTIONAL ]
-* Helps dealing with frequent UIParts references
-* This class is needed for PREFABs
-* "Semi" Stateful
-  * Reference to UIPart
-  * Reference to UIController
-  * Reference to nested UIContainer
-  * NO additional states!
-> class LevelUIContainer : MonoBehaviour
-<br/> -> [SerializeField] AmountUIPart _levelAmount;
-<br/> -> private LevelUIController _controller;
-<br/> -> public void SetupController()
